@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Generated pipeline outputs
+figures/
+outputs/
+
+# Documents, slides, and local archives
+*.pdf
+*.docx
+*.pptx
+*.zip
+Thumbs.db
+.DS_Store
